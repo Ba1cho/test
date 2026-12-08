@@ -1,0 +1,45 @@
+<?xml version="1.0" ?>
+<company name="ТехноСервис" generated="2024-01-01">
+  <department name="IT" location="Москва">
+    <employee id="35">
+      <fio>Иванов Иван Иванович</fio>
+      <age>35</age>
+      <position>программист</position>
+      <city>Москва</city>
+      <phone>+7-900-123-45-67</phone>
+      <hire_date>2018-05-12</hire_date>
+    </employee>
+    <employee id="28">
+      <fio>Петрова Мария Сергеевна</fio>
+      <age>28</age>
+      <position>аналитик</position>
+      <city>Санкт-Петербург</city>
+      <phone>+7-905-987-65-43</phone>
+      <hire_date>2020-03-20</hire_date>
+    </employee>
+    <employee id="42">
+      <fio>Сидоров Алексей Дмитриевич</fio>
+      <age>42</age>
+      <position>менеджер</position>
+      <city>Екатеринбург</city>
+      <phone>+7-910-555-00-11</phone>
+      <hire_date>2015-11-03</hire_date>
+    </employee>
+    <employee id="31">
+      <fio>Кузнецова Елена Васильевна</fio>
+      <age>31</age>
+      <position>дизайнер</position>
+      <city>Новосибирск</city>
+      <phone>+7-920-111-22-33</phone>
+      <hire_date>2019-07-15</hire_date>
+    </employee>
+    <employee id="29">
+      <fio>Попов Дмитрий Андреевич</fio>
+      <age>29</age>
+      <position>программист</position>
+      <city>Казань</city>
+      <phone>+7-930-444-55-66</phone>
+      <hire_date>2021-01-10</hire_date>
+    </employee>
+  </department>
+</company>
